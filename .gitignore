@@ -1,0 +1,57 @@
+# Виртуальные окружения
+test_env/
+venv/
+env/
+.test_env/
+.venv/
+.env/
+
+# Кэши Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Файлы IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Логи и базы данных
+*.log
+*.db
+*.sqlite3
+
+# Файлы с секретами
+.env
+config/local.py
+settings_local.py
+*.secret
+token.txt
+bot_token.txt
+settings.toml
+
+# Директории с загружаемыми файлами
+upload/
+uploads/
+download/
+downloads/
+media/
+static/
+
+# Дистрибутивы и сборки
+build/
+dist/
+MANIFEST
+
+# Временные файлы
+tmp/
+temp/
+*.tmp
+
+# Бэкапы
+*.backup
+BACKUP_*
+
